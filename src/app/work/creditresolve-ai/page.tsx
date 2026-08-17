@@ -295,7 +295,7 @@ export default function CreditResolveCaseStudy() {
               ["Role", "Product Design + Build"],
               ["Product", "Consumer Fintech Workflow"],
               ["Platform", "Web"],
-              ["Stage", "Closed Alpha Ã‚Â· v0.4.0"],
+              ["Stage", "Closed Alpha - v0.4.0"],
             ].map(([label, value]) => (
               <div key={label} className="bg-[#080809] p-5">
                 <p className="text-[9px] uppercase tracking-[0.18em] text-zinc-600">
@@ -527,7 +527,7 @@ export default function CreditResolveCaseStudy() {
       <footer className="relative z-10 border-t border-white/[0.06] py-8">
         <div className="container-shell flex flex-col gap-3 text-xs text-zinc-600 sm:flex-row sm:items-center sm:justify-between">
           <span>Kendra AI</span>
-          <span>AI Product Design Ãƒâ€šÃ‚Â· Product Building</span>
+          <span>AI Product Design ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â· Product Building</span>
         </div>
       </footer>
     </main>
