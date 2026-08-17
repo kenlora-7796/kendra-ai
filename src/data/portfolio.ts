@@ -1,4 +1,4 @@
-﻿export const navigation = [
+export const navigation = [
   {
     label: "Work",
     href: "#work",
@@ -48,8 +48,8 @@ export const featuredProjects = [
     name: "CreditResolve AI",
     category: "Fintech · AI Automation",
     description:
-      "An AI-assisted workflow for reviewing credit reports, organizing disputes, and generating structured consumer dispute packages.",
-    status: "In Development",
+      "A closed-alpha AI-assisted credit accuracy platform for reviewing credit reports, organizing consumer-confirmed disputes, generating personalized letters, and building structured dispute packages.",
+    status: "Closed Alpha · v0.4.0",
   },
   {
     slug: "loraos",

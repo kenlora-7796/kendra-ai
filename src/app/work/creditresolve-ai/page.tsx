@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Link from "next/link";
 import { motion } from "framer-motion";
@@ -56,17 +56,20 @@ const workflow = [
 ];
 
 const capabilities = [
-  "Dashboard",
+  "Authenticated Command Center",
+  "Secure Account Access",
   "Upload Workspace",
   "Credit Report Review",
   "Interactive Account Review",
   "Inquiry Review",
-  "Progress Tracking",
   "Dispute Case Builder",
   "Consumer Certifications",
-  "Letter Preview",
-  "Package Builder",
-  "Case Completion",
+  "Personalized Dispute Letters",
+  "Dispute Package Builder",
+  "Saved Case Management",
+  "Progress Tracking",
+  "User-Isolated Data Persistence",
+  "Password Recovery",
 ];
 
 const principles = [
@@ -281,8 +284,9 @@ export default function CreditResolveCaseStudy() {
             </h1>
 
             <p className="mt-8 max-w-3xl text-xl leading-8 tracking-[-0.02em] text-zinc-300 sm:text-2xl sm:leading-9">
-              A guided AI-assisted product for turning a complicated credit
-              dispute workflow into a clearer, structured consumer experience.
+              A closed-alpha AI-assisted credit accuracy platform that turns
+              complex credit-report review and dispute preparation into a
+              structured, consumer-controlled workflow.
             </p>
           </Reveal>
 
@@ -291,7 +295,7 @@ export default function CreditResolveCaseStudy() {
               ["Role", "Product Design + Build"],
               ["Product", "Consumer Fintech Workflow"],
               ["Platform", "Web"],
-              ["Stage", "Functional Product Flow"],
+              ["Stage", "Closed Alpha Ã‚Â· v0.4.0"],
             ].map(([label, value]) => (
               <div key={label} className="bg-[#080809] p-5">
                 <p className="text-[9px] uppercase tracking-[0.18em] text-zinc-600">
@@ -481,10 +485,12 @@ export default function CreditResolveCaseStudy() {
             </h2>
 
             <p className="mx-auto mt-7 max-w-2xl text-sm leading-7 text-zinc-400 sm:text-base">
-              CreditResolve AI reached a functioning end-to-end product flow
-              covering report review, account and inquiry review, case
-              building, certifications, letter preview, package creation, and
-              case completion.
+              CreditResolve AI reached Closed Alpha v0.4.0 as an authenticated,
+              end-to-end consumer credit dispute platform. The product now
+              supports credit report review, account and inquiry analysis,
+              consumer-confirmed dispute cases, personalized letter generation,
+              downloadable dispute packages, saved case management, progress
+              tracking, account recovery, and user-isolated data persistence.
             </p>
           </Reveal>
         </div>
@@ -521,7 +527,7 @@ export default function CreditResolveCaseStudy() {
       <footer className="relative z-10 border-t border-white/[0.06] py-8">
         <div className="container-shell flex flex-col gap-3 text-xs text-zinc-600 sm:flex-row sm:items-center sm:justify-between">
           <span>Kendra AI</span>
-          <span>AI Product Design · Product Building</span>
+          <span>AI Product Design Ãƒâ€šÃ‚Â· Product Building</span>
         </div>
       </footer>
     </main>
